@@ -42,6 +42,7 @@ To create the solid model from given drawing and section the solid model
 
 ## OUTPUT:
 ![image](https://github.com/lakshika180928/EX-No.4.1.-CUT-SECTION-OF-SOLIDS/blob/main/Screenshot%202026-11-30%20141419.png)
+![image](https://github.com/lakshika180928/EX-No.4.1.-CUT-SECTION-OF-SOLIDS/blob/main/Updated%20Mechanical%20Engineering%20Drawing%20Title%20Block.png)
 ## RESULT:
 
 Thus, the cut section for solid model is created.
